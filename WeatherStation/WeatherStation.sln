@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherStation", "WeatherStation\WeatherStation.csproj", "{7D82C1B8-0FA7-41CF-A3FE-64552838BACB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Database", "Database\Database.csproj", "{633E67BD-7FC3-463A-9182-E30C22CFB68D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7D82C1B8-0FA7-41CF-A3FE-64552838BACB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D82C1B8-0FA7-41CF-A3FE-64552838BACB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D82C1B8-0FA7-41CF-A3FE-64552838BACB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D82C1B8-0FA7-41CF-A3FE-64552838BACB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{633E67BD-7FC3-463A-9182-E30C22CFB68D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{633E67BD-7FC3-463A-9182-E30C22CFB68D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{633E67BD-7FC3-463A-9182-E30C22CFB68D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{633E67BD-7FC3-463A-9182-E30C22CFB68D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7C88F33F-C3DC-47B0-8A68-DA1FF84D3E14}
+	EndGlobalSection
+EndGlobal
